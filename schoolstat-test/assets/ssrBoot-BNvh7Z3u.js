@@ -1,0 +1,1 @@
+import{j as t,aK as e,v as s,J as n}from"./index-BWA1CJ6a.js";function i(){const o=n(!1);return t(()=>{window.requestAnimationFrame(()=>{o.value=!0})}),{ssrBootStyles:s(()=>o.value?void 0:{transition:"none !important"}),isBooted:e(o)}}export{i as u};
