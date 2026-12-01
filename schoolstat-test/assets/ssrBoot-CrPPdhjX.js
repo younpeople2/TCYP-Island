@@ -1,0 +1,1 @@
+import{z as t,aO as e,y as s,N as n}from"./index-BoBEQxlb.js";function i(){const o=n(!1);return t(()=>{window.requestAnimationFrame(()=>{o.value=!0})}),{ssrBootStyles:s(()=>o.value?void 0:{transition:"none !important"}),isBooted:e(o)}}export{i as u};
