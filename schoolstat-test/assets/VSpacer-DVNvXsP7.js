@@ -1,1 +1,0 @@
-import"./VContainer-R4ndpJuI.js";import{c as r}from"./createSimpleFunctional-BKCG8Svl.js";const e=r("v-spacer","div","VSpacer");export{e as V};
