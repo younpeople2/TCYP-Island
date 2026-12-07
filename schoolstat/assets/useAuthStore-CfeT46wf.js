@@ -1,0 +1,1 @@
+import{an as e}from"./index-D_jbMONM.js";const a=e("auth",{state:()=>({token:localStorage.getItem("token")||null}),actions:{async login(t){try{this.token=t,localStorage.setItem("token",this.token)}catch(o){throw o}},logout(){this.token=null,localStorage.removeItem("token")}}});export{a as u};
