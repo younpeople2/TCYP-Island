@@ -1,0 +1,1 @@
+import{x as s,aN as t,s as e,O as n}from"./index-DickhUuB.js";function i(){const o=n(!1);return s(()=>{window.requestAnimationFrame(()=>{o.value=!0})}),{ssrBootStyles:e(()=>o.value?void 0:{transition:"none !important"}),isBooted:t(o)}}export{i as u};
