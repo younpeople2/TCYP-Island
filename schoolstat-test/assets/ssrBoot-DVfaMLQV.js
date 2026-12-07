@@ -1,1 +1,0 @@
-import{z as t,aO as e,y as s,O as n}from"./index-BZJQDEBK.js";function i(){const o=n(!1);return t(()=>{window.requestAnimationFrame(()=>{o.value=!0})}),{ssrBootStyles:s(()=>o.value?void 0:{transition:"none !important"}),isBooted:e(o)}}export{i as u};
