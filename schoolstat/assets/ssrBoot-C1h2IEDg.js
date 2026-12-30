@@ -1,0 +1,1 @@
+import{x as s,aL as t,s as e,N as n}from"./index-BZxj_fsu.js";function i(){const o=n(!1);return s(()=>{window.requestAnimationFrame(()=>{o.value=!0})}),{ssrBootStyles:e(()=>o.value?void 0:{transition:"none !important"}),isBooted:t(o)}}export{i as u};
